@@ -1,0 +1,4 @@
+Font caption/tag: DejaVu Sans Bold, lisensi bebas (Bitstream Vera / Arev). Kit GitHub tidak membundel file font; engine memakai font DejaVu sistem, atau taruh DejaVuSans-Bold.ttf di folder assets/ ini.
+Dipakai untuk caption, tag, dan handle agar kit jalan tanpa font sistem.
+Font emoji warna tidak dibundel; renderer memakai Noto Color Emoji sistem
+bila ada, dan bintang vektor bila tidak ada.

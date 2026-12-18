@@ -1,0 +1,392 @@
+{
+  "title": "Kuku Cula dan Gading",
+  "handle": "@SAJAGAT-RAYA",
+  "duration": 27.0,
+  "poster_at": 1.35,
+  "board_lines": [
+    "KERATIN",
+    "DENTIN"
+  ],
+  "doctor_from": 6.74,
+  "scenes": [
+    {
+      "line": "Cula badak itu mirip kuku raksasa.",
+      "start": 0.0,
+      "end": 2.29,
+      "tag": "KUKU RAKSASA?",
+      "tag_color": "#E5383B",
+      "icons": [
+        "🦏"
+      ],
+      "bg": "outdoor",
+      "speaker": 0
+    },
+    {
+      "line": "Kuku manusia terbuat dari keratin, protein yang sama di rambut.",
+      "start": 2.78,
+      "end": 6.21,
+      "tag": "KERATIN",
+      "tag_color": "#FF8A3D",
+      "icons": [
+        "💅"
+      ],
+      "bg": "lab",
+      "speaker": 0
+    },
+    {
+      "line": "Cula badak juga keratin, seratnya rapat dan padat, tanpa tulang di dalamnya.",
+      "start": 6.74,
+      "end": 11.3,
+      "tag": "KERATIN PADAT",
+      "tag_color": "#7A4A21",
+      "icons": [
+        "🦏"
+      ],
+      "bg": "outdoor",
+      "speaker": 0
+    },
+    {
+      "line": "Beda lagi gading gajah, itu gigi seri yang memanjang.",
+      "start": 11.89,
+      "end": 14.96,
+      "tag": "GIGI MEMANJANG",
+      "tag_color": "#3F8CFF",
+      "icons": [
+        "🐘"
+      ],
+      "bg": "outdoor",
+      "speaker": 0
+    },
+    {
+      "line": "Gading terbuat dari dentin, bahan keras pembentuk gigi.",
+      "start": 15.54,
+      "end": 18.66,
+      "tag": "DENTIN",
+      "tag_color": "#3F8CFF",
+      "icons": [
+        "🦷"
+      ],
+      "bg": "lab",
+      "speaker": 1
+    },
+    {
+      "line": "Jadi kuku dan cula saudara bahan, gading saudara gigi.",
+      "start": 19.17,
+      "end": 22.85,
+      "tag": "SAUDARA BAHAN vs GIGI",
+      "tag_color": "#E5383B",
+      "icons": [
+        "💅",
+        "🦏",
+        "🐘"
+      ],
+      "bg": "studio",
+      "speaker": 0
+    },
+    {
+      "line": "Follow buat fakta unik lainnya.",
+      "start": 23.4,
+      "end": 25.16,
+      "tag": "SAJAGAT STICKMAN",
+      "tag_color": "#FF8A3D",
+      "icons": [
+        "🦏",
+        "🐘"
+      ],
+      "bg": "studio",
+      "speaker": 0
+    }
+  ],
+  "timelines": {
+    "narrator": [
+      {
+        "t": 0,
+        "motion": "run",
+        "blend": 0,
+        "root": {
+          "travel": [
+            -620,
+            -60,
+            0,
+            1.15
+          ]
+        }
+      },
+      {
+        "t": 1.15,
+        "motion": "jump",
+        "blend": 0.28,
+        "root": {
+          "const": -60
+        }
+      },
+      {
+        "t": 2.05,
+        "motion": "point",
+        "blend": 0.3,
+        "root": {
+          "const": -60
+        },
+        "kwargs": {
+          "side": 1
+        }
+      },
+      {
+        "t": 2.78,
+        "motion": "walk",
+        "blend": 0.3,
+        "root": {
+          "travel": [
+            -330,
+            -60,
+            2.78,
+            4.35
+          ]
+        }
+      },
+      {
+        "t": 4.35,
+        "motion": "present",
+        "blend": 0.35,
+        "root": {
+          "const": -60
+        }
+      },
+      {
+        "t": 5.55,
+        "motion": "think",
+        "blend": 0.35,
+        "root": {
+          "const": -60
+        }
+      },
+      {
+        "t": 6.74,
+        "motion": "dance",
+        "blend": 0.3,
+        "root": {
+          "const": -185
+        }
+      },
+      {
+        "t": 8.55,
+        "motion": "point",
+        "blend": 0.3,
+        "root": {
+          "const": -185
+        },
+        "kwargs": {
+          "side": 1
+        }
+      },
+      {
+        "t": 9.95,
+        "motion": "clap",
+        "blend": 0.3,
+        "root": {
+          "const": -185
+        }
+      },
+      {
+        "t": 11.89,
+        "motion": "shock",
+        "blend": 0.16,
+        "root": {
+          "const": -185
+        }
+      },
+      {
+        "t": 13.15,
+        "motion": "jump",
+        "blend": 0.3,
+        "root": {
+          "const": -185
+        }
+      },
+      {
+        "t": 14.15,
+        "motion": "present",
+        "blend": 0.3,
+        "root": {
+          "const": -185
+        }
+      },
+      {
+        "t": 15.54,
+        "motion": "idle",
+        "blend": 0.35,
+        "root": {
+          "const": -205
+        },
+        "kwargs": {
+          "expr": "happy",
+          "look": 0.75
+        }
+      },
+      {
+        "t": 17.15,
+        "motion": "clap",
+        "blend": 0.3,
+        "root": {
+          "const": -205
+        }
+      },
+      {
+        "t": 19.17,
+        "motion": "dance",
+        "blend": 0.3,
+        "root": {
+          "const": -185
+        }
+      },
+      {
+        "t": 21.25,
+        "motion": "jump",
+        "blend": 0.3,
+        "root": {
+          "const": -185
+        }
+      },
+      {
+        "t": 22.35,
+        "motion": "present",
+        "blend": 0.3,
+        "root": {
+          "const": -185
+        }
+      },
+      {
+        "t": 23.4,
+        "motion": "wave",
+        "blend": 0.3,
+        "root": {
+          "const": -165
+        }
+      },
+      {
+        "t": 25.05,
+        "motion": "dance",
+        "blend": 0.35,
+        "root": {
+          "const": -165
+        }
+      }
+    ],
+    "doctor": [
+      {
+        "t": 6.74,
+        "motion": "walk",
+        "blend": 0.3,
+        "root": {
+          "travel": [
+            640,
+            195,
+            6.74,
+            8.3
+          ]
+        }
+      },
+      {
+        "t": 8.3,
+        "motion": "clap",
+        "blend": 0.3,
+        "root": {
+          "const": 195
+        }
+      },
+      {
+        "t": 9.8,
+        "motion": "shrug",
+        "blend": 0.35,
+        "root": {
+          "const": 195
+        }
+      },
+      {
+        "t": 11.89,
+        "motion": "idle",
+        "blend": 0.3,
+        "root": {
+          "const": 195
+        },
+        "kwargs": {
+          "expr": "surprised",
+          "look": 0.7
+        }
+      },
+      {
+        "t": 13.3,
+        "motion": "clap",
+        "blend": 0.3,
+        "root": {
+          "const": 195
+        }
+      },
+      {
+        "t": 15.54,
+        "motion": "present",
+        "blend": 0.3,
+        "root": {
+          "const": 175
+        }
+      },
+      {
+        "t": 17.0,
+        "motion": "point",
+        "blend": 0.3,
+        "root": {
+          "const": 175
+        },
+        "kwargs": {
+          "side": 1
+        }
+      },
+      {
+        "t": 18.15,
+        "motion": "clap",
+        "blend": 0.3,
+        "root": {
+          "const": 175
+        }
+      },
+      {
+        "t": 19.17,
+        "motion": "dance",
+        "blend": 0.3,
+        "root": {
+          "const": 195
+        }
+      },
+      {
+        "t": 21.25,
+        "motion": "clap",
+        "blend": 0.3,
+        "root": {
+          "const": 195
+        }
+      },
+      {
+        "t": 23.4,
+        "motion": "wave",
+        "blend": 0.3,
+        "root": {
+          "const": 185
+        }
+      },
+      {
+        "t": 25.05,
+        "motion": "dance",
+        "blend": 0.35,
+        "root": {
+          "const": 185
+        }
+      }
+    ]
+  },
+  "voice": {
+    "engine": "avocado-native",
+    "voice_id": "avocado_v2:vg_id_m44",
+    "language": "id",
+    "note": "Buat voice.wav dari naskah scenes[].line digabung spasi, lihat README. JANGAN pakai Gemini."
+  }
+}

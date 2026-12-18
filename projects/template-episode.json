@@ -1,0 +1,117 @@
+{
+  "title": "Judul Episode",
+  "handle": "@SAJAGAT-RAYA",
+  "tail_seconds": 1.6,
+  "poster_at": 1.2,
+  "board_lines": [
+    "KATA 1",
+    "KATA 2"
+  ],
+  "doctor_from": 999,
+  "scenes": [
+    {
+      "line": "Hook mengejutkan di bawah sembilan kata.",
+      "tag": "HOOK?",
+      "tag_color": "#E5383B",
+      "icons": [
+        "⭐"
+      ],
+      "bg": "outdoor",
+      "speaker": 0
+    },
+    {
+      "line": "Fakta pertama dijelaskan singkat dan benar.",
+      "tag": "FAKTA 1",
+      "tag_color": "#FF8A3D",
+      "icons": [
+        "💡"
+      ],
+      "bg": "lab",
+      "speaker": 0
+    },
+    {
+      "line": "Fakta kedua, tetap satu ide per kalimat.",
+      "tag": "FAKTA 2",
+      "tag_color": "#3F8CFF",
+      "icons": [
+        "🔍"
+      ],
+      "bg": "outdoor",
+      "speaker": 0
+    },
+    {
+      "line": "Follow buat fakta unik lainnya.",
+      "tag": "SAJAGAT STICKMAN",
+      "tag_color": "#FF8A3D",
+      "icons": [],
+      "bg": "studio",
+      "speaker": 0
+    }
+  ],
+  "timelines": {
+    "narrator": [
+      {
+        "t": 0,
+        "motion": "run",
+        "blend": 0,
+        "root": {
+          "travel": [
+            -620,
+            -60,
+            0,
+            1.1
+          ]
+        }
+      },
+      {
+        "t": 1.1,
+        "motion": "jump",
+        "blend": 0.28,
+        "root": {
+          "const": -60
+        }
+      },
+      {
+        "t": 2.0,
+        "motion": "point",
+        "blend": 0.3,
+        "root": {
+          "const": -60
+        },
+        "kwargs": {
+          "side": 1
+        }
+      },
+      {
+        "t": 4.0,
+        "motion": "present",
+        "blend": 0.35,
+        "root": {
+          "const": -60
+        }
+      },
+      {
+        "t": 7.0,
+        "motion": "dance",
+        "blend": 0.3,
+        "root": {
+          "const": -60
+        }
+      },
+      {
+        "t": 10.0,
+        "motion": "wave",
+        "blend": 0.3,
+        "root": {
+          "const": -60
+        }
+      }
+    ],
+    "doctor": []
+  },
+  "voice": {
+    "engine": "avocado-native",
+    "voice_id": "avocado_v2:vg_id_m44",
+    "language": "id"
+  }
+}
